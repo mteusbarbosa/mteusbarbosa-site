@@ -1,0 +1,21 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.logo { display: flex; color: var(--ink); }
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+@media (max-width: 560px) {
+  .nav { gap: 14px; font-size: 0.68rem; letter-spacing: 0.1em; }
+}
