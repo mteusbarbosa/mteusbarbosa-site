@@ -27,7 +27,7 @@ Abra http://localhost:3000.
 
 ## Deploy
 
-Pronto para a [Vercel](https://vercel.com/new): importe o repositório, sem variáveis de ambiente.
+Deploy automático na Vercel a cada push na branch `main` (sem variáveis de ambiente).
 
 ## Créditos
 
